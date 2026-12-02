@@ -1,0 +1,9 @@
+BACKROOMS_MONSTER_PLAYMODE
+PASS 1: 13E en ciudad y 13S en Backrooms conservan su conexion bidireccional
+PASS 2: Lampara estable al inicio, situada despues del portal
+PASS 3: Portal13E no genera particulas
+FAIL: System.Exception: Portal13E presenta la vista sin deformacion ni desenfoque
+  at BackroomsMonsterValidation.Check (System.Boolean ok, System.String message) [0x0004e] in D:\workspace\DSJ\FinalProject_CGVCM\Assets\Editor\BackroomsMonsterValidation.cs:37 
+  at BackroomsMonsterValidation+<RefinementsRun>d__1.MoveNext () [0x00366] in D:\workspace\DSJ\FinalProject_CGVCM\Assets\Editor\BackroomsMonsterValidation.Refinements.cs:28 
+  at BackroomsMonsterValidation.Tick () [0x00077] in D:\workspace\DSJ\FinalProject_CGVCM\Assets\Editor\BackroomsMonsterValidation.cs:27 
+Passed: 3

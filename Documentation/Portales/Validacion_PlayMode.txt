@@ -1,0 +1,268 @@
+PORTAL_REVIEW_PLAYMODE
+PASS 1: 28 portales del mapa principal, incluido el nuevo par 14E/14S
+PASS 2: Cada portal tiene un render target independiente
+PASS 3: Portal10E: camara y destino visual coinciden con su teletransporte
+PASS 4: Portal10E: superficie nitida con textura correcta
+PASS 5: Portal10E: apertura sincronizada con el destino real
+PASS 6: Portal10E: actualiza la vista al observarlo de frente
+PASS 7: Portal10E: posicion y orientacion de ventana correctas
+IMAGE Portal10E -> Portal10S brightness=0.28584 variance=0.016296
+PASS 8: Portal10E: se actualiza desde un lateral sin zoom artificial
+PASS 9: Portal10E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 10: Portal10E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 11: Portal10S: camara y destino visual coinciden con su teletransporte
+PASS 12: Portal10S: superficie nitida con textura correcta
+PASS 13: Portal10S: apertura sincronizada con el destino real
+PASS 14: Portal10S: actualiza la vista al observarlo de frente
+PASS 15: Portal10S: posicion y orientacion de ventana correctas
+IMAGE Portal10S -> Portal10E brightness=0.22319 variance=0.014496
+PASS 16: Portal10S: se actualiza desde un lateral sin zoom artificial
+PASS 17: Portal10S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 18: Portal10S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 19: Portal11E: camara y destino visual coinciden con su teletransporte
+PASS 20: Portal11E: superficie nitida con textura correcta
+PASS 21: Portal11E: apertura sincronizada con el destino real
+PASS 22: Portal11E: actualiza la vista al observarlo de frente
+PASS 23: Portal11E: posicion y orientacion de ventana correctas
+IMAGE Portal11E -> Portal11S brightness=0.52829 variance=0.003796
+PASS 24: Portal11E: se actualiza desde un lateral sin zoom artificial
+PASS 25: Portal11E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 26: Portal11E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 27: Portal11S: camara y destino visual coinciden con su teletransporte
+PASS 28: Portal11S: superficie nitida con textura correcta
+PASS 29: Portal11S: apertura sincronizada con el destino real
+PASS 30: Portal11S: actualiza la vista al observarlo de frente
+PASS 31: Portal11S: posicion y orientacion de ventana correctas
+IMAGE Portal11S -> Portal11E brightness=0.32412 variance=0.013527
+PASS 32: Portal11S: se actualiza desde un lateral sin zoom artificial
+PASS 33: Portal11S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 34: Portal11S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 35: Portal12E: camara y destino visual coinciden con su teletransporte
+PASS 36: Portal12E: superficie nitida con textura correcta
+PASS 37: Portal12E: apertura sincronizada con el destino real
+PASS 38: Portal12E: actualiza la vista al observarlo de frente
+PASS 39: Portal12E: posicion y orientacion de ventana correctas
+IMAGE Portal12E -> Portal12S brightness=0.23894 variance=0.011863
+PASS 40: Portal12E: se actualiza desde un lateral sin zoom artificial
+PASS 41: Portal12E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 42: Portal12E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 43: Portal12S: camara y destino visual coinciden con su teletransporte
+PASS 44: Portal12S: superficie nitida con textura correcta
+PASS 45: Portal12S: apertura sincronizada con el destino real
+PASS 46: Portal12S: actualiza la vista al observarlo de frente
+PASS 47: Portal12S: posicion y orientacion de ventana correctas
+IMAGE Portal12S -> Portal2E brightness=0.32826 variance=0.017056
+PASS 48: Portal12S: se actualiza desde un lateral sin zoom artificial
+PASS 49: Portal12S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 50: Portal12S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 51: Portal13E: camara y destino visual coinciden con su teletransporte
+PASS 52: Portal13E: superficie nitida con textura correcta
+PASS 53: Portal13E: apertura sincronizada con el destino real
+PASS 54: Portal13E: actualiza la vista al observarlo de frente
+PASS 55: Portal13E: posicion y orientacion de ventana correctas
+IMAGE Portal13E -> Portal13S brightness=0.22379 variance=0.030690
+PASS 56: Portal13E: se actualiza desde un lateral sin zoom artificial
+PASS 57: Portal13E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 58: Portal13E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 59: Portal13S: camara y destino visual coinciden con su teletransporte
+PASS 60: Portal13S: superficie nitida con textura correcta
+PASS 61: Portal13S: apertura sincronizada con el destino real
+PASS 62: Portal13S: actualiza la vista al observarlo de frente
+PASS 63: Portal13S: posicion y orientacion de ventana correctas
+IMAGE Portal13S -> Portal13E brightness=0.17691 variance=0.012547
+PASS 64: Portal13S: se actualiza desde un lateral sin zoom artificial
+PASS 65: Portal13S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 66: Portal13S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 67: Portal14E: camara y destino visual coinciden con su teletransporte
+PASS 68: Portal14E: superficie nitida con textura correcta
+PASS 69: Portal14E: apertura sincronizada con el destino real
+PASS 70: Portal14E: actualiza la vista al observarlo de frente
+PASS 71: Portal14E: posicion y orientacion de ventana correctas
+IMAGE Portal14E -> Portal14S brightness=0.35560 variance=0.021245
+PASS 72: Portal14E: se actualiza desde un lateral sin zoom artificial
+PASS 73: Portal14E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 74: Portal14E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 75: Portal14S: camara y destino visual coinciden con su teletransporte
+PASS 76: Portal14S: superficie nitida con textura correcta
+PASS 77: Portal14S: apertura sincronizada con el destino real
+PASS 78: Portal14S: actualiza la vista al observarlo de frente
+PASS 79: Portal14S: posicion y orientacion de ventana correctas
+IMAGE Portal14S -> Portal14E brightness=0.11713 variance=0.012390
+PASS 80: Portal14S: se actualiza desde un lateral sin zoom artificial
+PASS 81: Portal14S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 82: Portal14S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 83: Portal1E: camara y destino visual coinciden con su teletransporte
+PASS 84: Portal1E: superficie nitida con textura correcta
+PASS 85: Portal1E: apertura sincronizada con el destino real
+PASS 86: Portal1E: actualiza la vista al observarlo de frente
+PASS 87: Portal1E: posicion y orientacion de ventana correctas
+IMAGE Portal1E -> Portal1S brightness=0.35945 variance=0.010020
+PASS 88: Portal1E: se actualiza desde un lateral sin zoom artificial
+PASS 89: Portal1E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 90: Portal1E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 91: Portal1S: camara y destino visual coinciden con su teletransporte
+PASS 92: Portal1S: superficie nitida con textura correcta
+PASS 93: Portal1S: apertura sincronizada con el destino real
+PASS 94: Portal1S: actualiza la vista al observarlo de frente
+PASS 95: Portal1S: posicion y orientacion de ventana correctas
+IMAGE Portal1S -> Portal1E brightness=0.36196 variance=0.019137
+PASS 96: Portal1S: se actualiza desde un lateral sin zoom artificial
+PASS 97: Portal1S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 98: Portal1S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 99: Portal2E: camara y destino visual coinciden con su teletransporte
+PASS 100: Portal2E: superficie nitida con textura correcta
+PASS 101: Portal2E: apertura sincronizada con el destino real
+PASS 102: Portal2E: actualiza la vista al observarlo de frente
+PASS 103: Portal2E: posicion y orientacion de ventana correctas
+IMAGE Portal2E -> Portal2S brightness=0.24036 variance=0.011708
+PASS 104: Portal2E: se actualiza desde un lateral sin zoom artificial
+PASS 105: Portal2E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 106: Portal2E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 107: Portal2S: camara y destino visual coinciden con su teletransporte
+PASS 108: Portal2S: superficie nitida con textura correcta
+PASS 109: Portal2S: apertura sincronizada con el destino real
+PASS 110: Portal2S: actualiza la vista al observarlo de frente
+PASS 111: Portal2S: posicion y orientacion de ventana correctas
+IMAGE Portal2S -> Portal2E brightness=0.33760 variance=0.017276
+PASS 112: Portal2S: se actualiza desde un lateral sin zoom artificial
+PASS 113: Portal2S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 114: Portal2S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 115: Portal3E: camara y destino visual coinciden con su teletransporte
+PASS 116: Portal3E: superficie nitida con textura correcta
+PASS 117: Portal3E: apertura sincronizada con el destino real
+PASS 118: Portal3E: actualiza la vista al observarlo de frente
+PASS 119: Portal3E: posicion y orientacion de ventana correctas
+IMAGE Portal3E -> Portal3S brightness=0.35373 variance=0.011218
+PASS 120: Portal3E: se actualiza desde un lateral sin zoom artificial
+PASS 121: Portal3E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 122: Portal3E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 123: Portal3S: camara y destino visual coinciden con su teletransporte
+PASS 124: Portal3S: superficie nitida con textura correcta
+PASS 125: Portal3S: apertura sincronizada con el destino real
+PASS 126: Portal3S: actualiza la vista al observarlo de frente
+PASS 127: Portal3S: posicion y orientacion de ventana correctas
+IMAGE Portal3S -> Portal3E brightness=0.25243 variance=0.013406
+PASS 128: Portal3S: se actualiza desde un lateral sin zoom artificial
+PASS 129: Portal3S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 130: Portal3S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 131: Portal4E: camara y destino visual coinciden con su teletransporte
+PASS 132: Portal4E: superficie nitida con textura correcta
+PASS 133: Portal4E: apertura sincronizada con el destino real
+PASS 134: Portal4E: actualiza la vista al observarlo de frente
+PASS 135: Portal4E: posicion y orientacion de ventana correctas
+IMAGE Portal4E -> Portal4S brightness=0.26282 variance=0.015149
+PASS 136: Portal4E: se actualiza desde un lateral sin zoom artificial
+PASS 137: Portal4E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 138: Portal4E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 139: Portal4S: camara y destino visual coinciden con su teletransporte
+PASS 140: Portal4S: superficie nitida con textura correcta
+PASS 141: Portal4S: apertura sincronizada con el destino real
+PASS 142: Portal4S: actualiza la vista al observarlo de frente
+PASS 143: Portal4S: posicion y orientacion de ventana correctas
+IMAGE Portal4S -> Portal4E brightness=0.23799 variance=0.012004
+PASS 144: Portal4S: se actualiza desde un lateral sin zoom artificial
+PASS 145: Portal4S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 146: Portal4S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 147: Portal5E: camara y destino visual coinciden con su teletransporte
+PASS 148: Portal5E: superficie nitida con textura correcta
+PASS 149: Portal5E: apertura sincronizada con el destino real
+PASS 150: Portal5E: actualiza la vista al observarlo de frente
+PASS 151: Portal5E: posicion y orientacion de ventana correctas
+IMAGE Portal5E -> Portal5S brightness=0.24377 variance=0.019081
+PASS 152: Portal5E: se actualiza desde un lateral sin zoom artificial
+PASS 153: Portal5E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 154: Portal5E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 155: Portal5S: camara y destino visual coinciden con su teletransporte
+PASS 156: Portal5S: superficie nitida con textura correcta
+PASS 157: Portal5S: apertura sincronizada con el destino real
+PASS 158: Portal5S: actualiza la vista al observarlo de frente
+PASS 159: Portal5S: posicion y orientacion de ventana correctas
+IMAGE Portal5S -> Portal5E brightness=0.21503 variance=0.015424
+PASS 160: Portal5S: se actualiza desde un lateral sin zoom artificial
+PASS 161: Portal5S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 162: Portal5S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 163: Portal6E: camara y destino visual coinciden con su teletransporte
+PASS 164: Portal6E: superficie nitida con textura correcta
+PASS 165: Portal6E: apertura sincronizada con el destino real
+PASS 166: Portal6E: actualiza la vista al observarlo de frente
+PASS 167: Portal6E: posicion y orientacion de ventana correctas
+IMAGE Portal6E -> Portal6S brightness=0.29430 variance=0.017898
+PASS 168: Portal6E: se actualiza desde un lateral sin zoom artificial
+PASS 169: Portal6E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 170: Portal6E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 171: Portal6S: camara y destino visual coinciden con su teletransporte
+PASS 172: Portal6S: superficie nitida con textura correcta
+PASS 173: Portal6S: apertura sincronizada con el destino real
+PASS 174: Portal6S: actualiza la vista al observarlo de frente
+PASS 175: Portal6S: posicion y orientacion de ventana correctas
+IMAGE Portal6S -> Portal6E brightness=0.24173 variance=0.014998
+PASS 176: Portal6S: se actualiza desde un lateral sin zoom artificial
+PASS 177: Portal6S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 178: Portal6S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 179: Portal7E: camara y destino visual coinciden con su teletransporte
+PASS 180: Portal7E: superficie nitida con textura correcta
+PASS 181: Portal7E: apertura sincronizada con el destino real
+PASS 182: Portal7E: actualiza la vista al observarlo de frente
+PASS 183: Portal7E: posicion y orientacion de ventana correctas
+IMAGE Portal7E -> Portal7S brightness=0.27405 variance=0.020428
+PASS 184: Portal7E: se actualiza desde un lateral sin zoom artificial
+PASS 185: Portal7E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 186: Portal7E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 187: Portal7S: camara y destino visual coinciden con su teletransporte
+PASS 188: Portal7S: superficie nitida con textura correcta
+PASS 189: Portal7S: apertura sincronizada con el destino real
+PASS 190: Portal7S: actualiza la vista al observarlo de frente
+PASS 191: Portal7S: posicion y orientacion de ventana correctas
+IMAGE Portal7S -> Portal7E brightness=0.22775 variance=0.018617
+PASS 192: Portal7S: se actualiza desde un lateral sin zoom artificial
+PASS 193: Portal7S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 194: Portal7S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 195: Portal8E: camara y destino visual coinciden con su teletransporte
+PASS 196: Portal8E: superficie nitida con textura correcta
+PASS 197: Portal8E: apertura sincronizada con el destino real
+PASS 198: Portal8E: actualiza la vista al observarlo de frente
+PASS 199: Portal8E: posicion y orientacion de ventana correctas
+IMAGE Portal8E -> Portal8S brightness=0.25577 variance=0.018855
+PASS 200: Portal8E: se actualiza desde un lateral sin zoom artificial
+PASS 201: Portal8E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 202: Portal8E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 203: Portal8S: camara y destino visual coinciden con su teletransporte
+PASS 204: Portal8S: superficie nitida con textura correcta
+PASS 205: Portal8S: apertura sincronizada con el destino real
+PASS 206: Portal8S: actualiza la vista al observarlo de frente
+PASS 207: Portal8S: posicion y orientacion de ventana correctas
+IMAGE Portal8S -> Portal8E brightness=0.27797 variance=0.015931
+PASS 208: Portal8S: se actualiza desde un lateral sin zoom artificial
+PASS 209: Portal8S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 210: Portal8S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 211: Portal9E: camara y destino visual coinciden con su teletransporte
+PASS 212: Portal9E: superficie nitida con textura correcta
+PASS 213: Portal9E: apertura sincronizada con el destino real
+PASS 214: Portal9E: actualiza la vista al observarlo de frente
+PASS 215: Portal9E: posicion y orientacion de ventana correctas
+IMAGE Portal9E -> Portal9S brightness=0.29547 variance=0.015031
+PASS 216: Portal9E: se actualiza desde un lateral sin zoom artificial
+PASS 217: Portal9E: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 218: Portal9E: puerta real restaurada para la camara del jugador y los otros portales
+PASS 219: Portal9S: camara y destino visual coinciden con su teletransporte
+PASS 220: Portal9S: superficie nitida con textura correcta
+PASS 221: Portal9S: apertura sincronizada con el destino real
+PASS 222: Portal9S: actualiza la vista al observarlo de frente
+PASS 223: Portal9S: posicion y orientacion de ventana correctas
+IMAGE Portal9S -> Portal9E brightness=0.21257 variance=0.013488
+PASS 224: Portal9S: se actualiza desde un lateral sin zoom artificial
+PASS 225: Portal9S: marco, hoja y superficie de salida excluidos al renderizar su destino
+PASS 226: Portal9S: puerta real restaurada para la camara del jugador y los otros portales
+PASS 227: Nuevo par 14 conectado en ambos sentidos
+PASS 228: 14E situado en el extremo noreste del laberinto
+HIDDEN_PORTAL sight blocked=True hit=CampLevel/Camp/RectUnit1 (9)/VerticalTray
+PASS 229: Cruce fisico de Portal14E con CharacterController
+PASS 230: Salida de Portal14E junto al destino correcto
+PASS 231: Espacio de salida libre en Portal14S
+PASS 232: Cruce fisico de Portal14S con CharacterController
+PASS 233: Salida de Portal14S junto al destino correcto
+PASS 234: Espacio de salida libre en Portal14E
+PASS 235: Sin errores de render ni excepciones durante la revision
+Capturas individuales de frente, lateral y textura de destino de cada portal. Las posiciones de prueba y las puertas abiertas se descartan al salir de Play.
+Passed: 235
+PORTAL_REVIEW_PLAYMODE_OK

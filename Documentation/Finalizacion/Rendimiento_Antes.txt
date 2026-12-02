@@ -1,0 +1,6 @@
+EDITOR_GAMEVIEW_MEASUREMENT Antes
+Samples: 190
+Mean frame ms: 31.70539
+P95 frame ms: 37.7393
+Game camera renders per sampled frame: 25.93684
+Measurement includes editor overhead. Not a standalone build FPS guarantee.

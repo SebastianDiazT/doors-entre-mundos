@@ -1,0 +1,23 @@
+FULL_GAME_FLOW_PLAYMODE
+PROBE_ONLY: entry framing and physical ship interaction position; not a full game completion.
+PASS 1: Primera llegada presenta el objetivo de CampLevel
+PASS 2: La presentacion protege y pausa el mundo en CampLevel
+PASS 3: Vuelven tiempo, camara e interacciones en CampLevel
+PASS 4: Un unico AudioListener despues de CampLevel
+PASS 5: Primera llegada presenta el objetivo de CityLevel
+PASS 6: La presentacion protege y pausa el mundo en CityLevel
+PASS 7: Vuelven tiempo, camara e interacciones en CityLevel
+PASS 8: Un unico AudioListener despues de CityLevel
+PASS 9: Requisitos de apertura satisfechos para Portal13E
+PASS 10: Cruce fisico y destino correcto de Portal13E a Portal13S
+PASS 11: Primera llegada presenta el objetivo de BackroomsLevel
+PASS 12: La presentacion protege y pausa el mundo en BackroomsLevel
+PASS 13: La presentacion de Backrooms no encuadra la hoja del portal a quemarropa
+BACKROOMS_SHOT camera=(899.19, -23.21, -2380.01) player=(899.06, -24.71, -2380.01) forward=(0.00, 0.00, -1.00)
+PASS 14: Vuelven tiempo, camara e interacciones en BackroomsLevel
+PASS 15: Un unico AudioListener despues de BackroomsLevel
+PASS 16: Punto del motor activa su trigger fisico sin entrar a la consola
+PASS 17: Punto de consola activa su trigger fisico
+PASS 18: Preparacion sin errores de ejecucion
+Passed: 18
+FLOW_PREPARATION_PLAYMODE_OK

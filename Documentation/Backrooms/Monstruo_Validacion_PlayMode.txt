@@ -1,0 +1,49 @@
+BACKROOMS_MONSTER_PLAYMODE
+PASS 1: Un unico MonsterMutant7 configurado en Backrooms
+PASS 2: El monstruo permanece inactivo fuera de su nivel
+PASS 3: Sin audio de Backrooms ni mute exterior fuera del nivel
+PASS 4: Daño fijo de 50 y 143 posiciones de navegacion
+PASS 5: Perfil NavMesh exclusivo sin alterar el radio de enemigos anteriores
+PASS 6: Los ocho audios del diseño son clips validos asignados
+PASS 7: Al entrar aparece patrullando sobre su NavMesh
+PASS 8: Ambiente de horror continuo y exterior silenciado dentro
+PASS 9: La deteccion usa el estado real de la capsula agachada
+PASS 10: Las 143 celdas estan conectadas para el agente del monstruo
+ORBIT samples=58 in 5-25m=58 travelled=16.21
+PASS 11: Deambula mayormente en el entorno del jugador y se desplaza fisicamente
+PASS 12: Moverse agachado/en silencio no revela automaticamente al jugador
+PASS 13: No oye sonidos por fuera de su radio
+PASS 14: Una muestra de movimiento agachado no emite pasos audibles
+PASS 15: Una muestra de caminar emite ruido
+PASS 16: El primer paso audible dispara deteccion y persecucion rapidamente
+PASS 17: La deteccion reproduce monster_findsyou
+PASS 18: Correr tambien emite ruido y usa un alcance mayor
+PASS 19: La carrera se oye mas lejos que la marcha
+PASS 20: Persecucion con sonido de carrera 3D desde el monstruo
+PASS 21: No obtiene la nueva posicion silenciosa del jugador a traves de paredes
+PASS 22: Si pierde el ruido y la vista pasa a buscar el ultimo lugar conocido
+PASS 23: Al salir deja de perseguir y no abandona el nivel
+PASS 24: Al salir se apaga el audio del monstruo y vuelve el ambiente exterior
+PASS 25: Reingreso reinicia el deambular, sin target anterior
+PASS 26: Una cerradura cerrada corta el camino del NavMesh: no atraviesa la puerta
+PASS 27: Se conserva la apertura de puerta con su llave
+OPEN_GATE_NAV PathComplete hinge=(0.00, 100.00, 0.00) obstacle=False a=(951.00, -24.85, -2380.00) b=(953.00, -24.85, -2380.00)
+PASS 28: Al abrir la puerta la ruta vuelve a estar disponible
+PASS 29: El primer golpe real quita exactamente 50 puntos sin matar
+PASS 30: El golpe no letal no dispara el jumpscare
+PASS 31: El abalanzarse mantiene la cabeza delante de la camara en el golpe cercano
+PASS 32: El segundo golpe mata e inicia la mordida en primera persona
+PASS 33: Jumpscare bloquea controles y muestra solo al monstruo sobre fondo negro
+PASS 34: La animacion de mordida continua aunque el mundo este detenido
+PASS 35: La escena breve termina y conserva el estado de muerte
+PASS 36: La camara y la atmosfera se restauran tras el jumpscare
+PASS 37: La pantalla normal permite reaparecer despues de la mordida
+PASS 38: El jumpscare conserva un unico AudioListener
+PASS 39: Reaparecer recupera vida, controles y tiempo normal
+PASS 40: Reaparecer conserva inventario y progreso del puzzle
+PASS 41: Reaparecer en campamento limpia persecucion y ambiente de horror
+PASS 42: Otras muertes mantienen su pantalla normal sin jumpscare del monstruo
+PASS 43: Sin errores ni excepciones durante las pruebas
+Ataques, animacion, audio y navegacion ejecutados en Play Mode. Las muestras de ruido usan la misma funcion con movimiento agachado/caminando/corriendo; no se simulo pulsacion de teclas. Las ubicaciones de prueba y el inventario se descartan al detener Play.
+Passed: 43
+BACKROOMS_MONSTER_PLAYMODE_OK

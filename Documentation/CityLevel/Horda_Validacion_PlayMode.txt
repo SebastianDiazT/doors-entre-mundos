@@ -1,0 +1,11 @@
+CITY_HORDE_PLAYMODE_VALIDATION
+PASS 1: Jugador creado desde cero instala su emisor al iniciar PlayerMovement
+PASS 2: 72 zombis y 34 vehiculos en la copia de la ciudad actual
+PASS 3: Modelos y colliders de los autos permanecen en su lugar de estacionamiento
+PASS 4: Alarmas silenciosas al iniciar lejos de los autos
+PASS 5: Ningun script faltante
+FAIL: System.Exception: Materiales y shaders validos
+  at CityHordeValidation.Check (System.Boolean condition, System.String text) [0x0004e] in D:\workspace\DSJ\FinalProject_CGVCM\Assets\Editor\CityHordeValidation.cs:70 
+  at CityHordeValidation+<Run>d__14.MoveNext () [0x002ad] in D:\workspace\DSJ\FinalProject_CGVCM\Assets\Editor\CityHordeValidation.cs:98 
+  at CityHordeValidation.Tick () [0x0005a] in D:\workspace\DSJ\FinalProject_CGVCM\Assets\Editor\CityHordeValidation.cs:28 
+Checks passed: 5

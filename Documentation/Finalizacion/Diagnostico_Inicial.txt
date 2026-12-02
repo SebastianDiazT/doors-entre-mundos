@@ -1,0 +1,114 @@
+FINAL_GAME_SURVEY Assets/Scenes/Level_Main.unity
+ROOT CampLevel pos=(-21.41325, 3.02891, 7.7458) bounds=Center: (24.35, 8.61, -22.48), Extents: (101.51, 13.40, 90.29)
+ROOT HospitalLevel pos=(-135.2, 0, 65.19759) bounds=Center: (-188.18, 1.50, 2.36), Extents: (9.65, 1.51, 5.61)
+ROOT RocksLevel pos=(-47.667202, 1.658402, 417.946045) bounds=Center: (-38.93, 17.01, 418.97), Extents: (74.34, 23.82, 86.45)
+ROOT RespawnPoint pos=(8.62, 0, 0) bounds=Center: (0.29, 0.90, -0.03), Extents: (0.86, 0.90, 0.18)
+ROOT Directional Light pos=(0, 3, 0) bounds=Center: (0.00, 3.00, 0.00), Extents: (0.00, 0.00, 0.00)
+ROOT EnergySoda pos=(5.947578, 0.5, 9.318892) bounds=Center: (5.95, 1.26, 9.32), Extents: (0.15, 0.26, 0.15)
+ROOT Collectible_Rock pos=(2.2, 0.470000029, 7.95) bounds=Center: (2.20, 0.47, 7.95), Extents: (0.31, 0.25, 0.31)
+ROOT Collectible_Rock (1) pos=(2.2, 0.470000029, 6.474) bounds=Center: (2.20, 0.47, 6.47), Extents: (0.31, 0.25, 0.31)
+ROOT Collectible_Rock (2) pos=(3.146, 0.470000029, 6.474) bounds=Center: (3.15, 0.47, 6.47), Extents: (0.31, 0.25, 0.31)
+ROOT Collectible_Rock (3) pos=(3.146, 0.470000029, 7.602) bounds=Center: (3.15, 0.47, 7.60), Extents: (0.31, 0.25, 0.31)
+ROOT PizzaHeal pos=(6.1323905, 0.500000238, 6.50310326) bounds=Center: (6.12, 1.03, 6.52), Extents: (0.51, 0.10, 0.51)
+ROOT MainCanvas pos=(338.5, 344.5, 0) bounds=Center: (338.50, 344.50, 0.00), Extents: (0.00, 0.00, 0.00)
+ROOT EventSystem pos=(0, 0, 0) bounds=Center: (0.00, 0.00, 0.00), Extents: (0.00, 0.00, 0.00)
+ROOT SistemaTiempo pos=(-191.555954, 2.76047, 0.30429) bounds=Center: (-191.56, 2.76, 0.30), Extents: (0.00, 0.00, 0.00)
+ROOT RocketLaunchCamera pos=(0.944889069, 13.00676, -17.48398) bounds=Center: (0.94, 13.01, -17.48), Extents: (0.00, 0.00, 0.00)
+ROOT Enemy pos=(-44.32161, -1.07531, 418.6685) bounds=Center: (-44.32, -0.43, 418.69), Extents: (0.50, 0.69, 0.52)
+ROOT DesertLevel pos=(84.63776, 0, -888.4843) bounds=Center: (29.01, -0.07, -888.32), Extents: (106.84, 23.24, 107.09)
+ROOT CityLevel pos=(380, 0, -1600) bounds=Center: (380.00, 14.93, -1600.00), Extents: (112.00, 15.53, 112.00)
+ITEM orbe DesertLevel/Orbe (1)/OrbeMano active=True root=(37.7067566, 13.447, -912.4923) center=(37.7067566, 13.447, -912.4923)
+ITEM roca Collectible_Rock (1)/CollectibleModel active=True root=(2.10260224, 0.367181838, 6.42518139) center=(2.2, 0.470000058, 6.474)
+ITEM llave HospitalLevel/CollectibleKey/CollectibleModel active=True root=(-188.477631, 1.23544383, 5.05473328) center=(-188.473145, 1.19998789, 5.039089)
+ITEM roca Collectible_Rock (2)/CollectibleModel active=True root=(3.048602, 0.367181838, 6.42518139) center=(3.146, 0.470000058, 6.474)
+ITEM pizza PizzaHeal/Pizza Margarita cut (1) active=True root=(6.13612461, 1.0027355, 6.50310326) center=(6.11603, 1.01472807, 6.5221467)
+ITEM roca Collectible_Rock (3)/CollectibleModel active=True root=(3.048602, 0.367181838, 7.55318165) center=(3.146, 0.470000058, 7.602)
+ITEM orbe RocksLevel/Orbe/OrbeMano active=True root=(-52.1652222, 25.9884, 465.1956) center=(-52.1652222, 25.9884, 465.1956)
+ITEM roca Collectible_Rock/CollectibleModel active=True root=(2.10260224, 0.367181838, 7.901181) center=(2.2, 0.470000058, 7.95)
+ITEM orbe HospitalLevel/Orbe/OrbeMano active=True root=(-186.18, 0.93, 5.867592) center=(-186.18, 0.93, 5.867592)
+ITEM pizza RocksLevel/RocksParkour/PizzaHeal/Pizza Margarita cut (1) active=True root=(-68.96301, 24.1625061, 375.450684) center=(-68.99316, 24.1804943, 375.479248)
+ITEM orbe CityLevel/11_Orbe_de_Energia/Orbe_Energia_Ciudad/OrbeMano active=True root=(380, 1.32, -1600) center=(380, 1.32, -1600)
+ITEM soda EnergySoda/Soda can C active=True root=(5.947578, 1, 9.318892) center=(5.94757748, 1.26249576, 9.318892)
+CAMERA CityLevel/Portals/Portal12S/Camera_Portal active=True enabled=True far=1000 pos=(324.462341, 1.59391761, -1641.9613) rt=256x256
+CAMERA RocksLevel/Portals/Portal6E/Camera_Portal active=True enabled=True far=1000 pos=(-46.9551239, 11.8626881, 398.7209) rt=256x256
+CAMERA DesertLevel/Portals/Portal11S/Camera_Portal active=True enabled=True far=1000 pos=(7.57096863, 7.15877, -829.0932) rt=256x256
+CAMERA DesertLevel/Portals/Portal12E/Camera_Portal active=True enabled=True far=1000 pos=(2.67531586, 7.598902, -952.583069) rt=256x256
+CAMERA RocksLevel/Portals/Portal4S/Camera_Portal active=True enabled=True far=1000 pos=(-17.7178535, 20.3269367, 380.972961) rt=256x256
+CAMERA CityLevel/Portals/Portal13E/Camera_Portal active=True enabled=True far=1000 pos=(369.420868, 2.0453, -1561.71753) rt=1920x1080
+CAMERA RocksLevel/Portals/Portal7S/Camera_Portal active=True enabled=True far=1000 pos=(-65.54162, 24.9850883, 390.806458) rt=256x256
+CAMERA RocksLevel/Portals/Portal8S/Camera_Portal active=True enabled=True far=1000 pos=(-21.7038021, 21.8259411, 418.775146) rt=256x256
+CAMERA RocksLevel/Portals/Portal8E/Camera_Portal active=True enabled=True far=1000 pos=(-65.4547348, 19.313612, 415.017426) rt=256x256
+CAMERA RocksLevel/Portals/Portal2S/Camera_Portal active=True enabled=True far=1000 pos=(-34.01692, 1.73755538, 370.1665) rt=1920x1080
+CAMERA RocksLevel/Portals/Portal10S/Camera_Portal active=True enabled=True far=1000 pos=(-48.22664, 31.2571564, 470.466736) rt=256x256
+CAMERA RocketLaunchCamera active=False enabled=True far=1200 pos=(0.944889069, 13.00676, -17.48398) rt=screen
+CAMERA RocksLevel/Portals/Portal9E/Camera_Portal active=True enabled=True far=1000 pos=(-39.7042465, 16.8776569, 436.9954) rt=256x256
+CAMERA HospitalLevel/Portals/Portal11E/Camera_Portal active=True enabled=True far=1000 pos=(-179.962982, 1.76952887, 0.973594666) rt=256x256
+CAMERA HospitalLevel/Portals/Portal2E/Camera_Portal active=True enabled=True far=1000 pos=(-189.03215, 1.6492, 1.02799988) rt=1920x1080
+CAMERA RocksLevel/Portals/Portal9S/Camera_Portal active=True enabled=True far=1000 pos=(-62.81332, 27.8453064, 436.026581) rt=256x256
+CAMERA RocksLevel/Portals/Portal6S/Camera_Portal active=True enabled=True far=1000 pos=(-68.22145, 27.20788, 411.110535) rt=256x256
+CAMERA HospitalLevel/Portals/Portal3S/Camera_Portal active=True enabled=True far=1000 pos=(-189.0892, 1.6522, 6.69553) rt=256x256
+CAMERA RocksLevel/Portals/Portal4E/Camera_Portal active=True enabled=True far=1000 pos=(-32.82449, 1.16779888, 386.987122) rt=256x256
+CAMERA RocksLevel/Portals/Portal5E/Camera_Portal active=True enabled=True far=1000 pos=(-15.6190681, 15.7164841, 396.611084) rt=256x256
+CAMERA CampLevel/Portals/Portal1E/Camera_Portal active=True enabled=True far=1000 pos=(-0.01758957, 1.4369216, 8.252409) rt=1920x1080
+CAMERA RespawnPoint/Player/Main Camera active=True enabled=True far=1000 pos=(0.289999962, 1.5, 0.13) rt=screen
+CAMERA RocksLevel/Portals/Portal7E/Camera_Portal active=True enabled=True far=1000 pos=(-79.20384, 18.7665119, 396.146) rt=256x256
+CAMERA HospitalLevel/Portals/Portal1S/Camera_Portal active=True enabled=True far=1000 pos=(-195.36, 1.6522, 0.9459915) rt=1920x1080
+CAMERA RocksLevel/Portals/Portal3E/Camera_Portal active=True enabled=True far=1000 pos=(-84.37668, 3.68660188, 353.735565) rt=256x256
+CAMERA RocksLevel/Portals/Portal10E/Camera_Portal active=True enabled=True far=1000 pos=(-66.56407, 20.84331, 448.819977) rt=256x256
+CAMERA RocksLevel/Portals/Portal5S/Camera_Portal active=True enabled=True far=1000 pos=(-42.7512779, 18.5234852, 393.6156) rt=256x256
+LANDMARK CampLevel/Camp/Tent_1 pos=(8.318699, 0.0160300732, -0.6199999) forward=(0, 0, 1) bounds=Center: (8.32, 1.74, -2.01), Extents: (5.01, 1.83, 5.35)
+LANDMARK CampLevel/Camp/Tent_1/Tent_Base pos=(8.318699, 0.025706768, -0.6199999) forward=(0, -1.62920685E-07, 1) bounds=Center: (8.28, 1.79, -2.01), Extents: (3.28, 1.78, 5.35)
+LANDMARK CampLevel/Camp/Tent_1/Tent_Rope pos=(8.249874, 0.0160300732, -2.20693779) forward=(0, -1.62920685E-07, 1) bounds=Center: (12.02, 1.50, -2.21), Extents: (1.31, 1.59, 0.08)
+LANDMARK CampLevel/Camp/Tent_1/Tent_Rope (1) pos=(8.249874, 0.0160300732, 2.90653) forward=(0, -1.62920685E-07, 1) bounds=Center: (12.02, 1.50, 2.91), Extents: (1.31, 1.59, 0.08)
+LANDMARK CampLevel/Camp/Tent_1/Tent_Rope (2) pos=(8.249874, 0.0160300732, -6.854904) forward=(0, -1.62920685E-07, 1) bounds=Center: (12.02, 1.50, -6.85), Extents: (1.31, 1.59, 0.08)
+LANDMARK CampLevel/Camp/Tent_1/Tent_Rope (3) pos=(8.392439, 0.0160300732, -2.20693779) forward=(0, 0, -1) bounds=Center: (4.62, 1.50, -2.21), Extents: (1.31, 1.59, 0.08)
+LANDMARK CampLevel/Camp/Tent_1/Tent_Rope (4) pos=(8.392439, 0.0160300732, 2.90653) forward=(0, 0, -1) bounds=Center: (4.62, 1.50, 2.91), Extents: (1.31, 1.59, 0.08)
+LANDMARK CampLevel/Camp/Tent_1/Tent_Rope (5) pos=(8.392439, 0.0160300732, -6.854904) forward=(0, 0, -1) bounds=Center: (4.62, 1.50, -6.85), Extents: (1.31, 1.59, 0.08)
+LANDMARK CampLevel/Camp/GameObject/bed_green pos=(6.640999, -0.0009999275, -4.43800068) forward=(-1.19209278E-06, 0, -1) bounds=Center: (6.64, 0.28, -4.44), Extents: (0.57, 0.28, 1.16)
+LANDMARK CampLevel/Camp/GameObject/bed_green (1) pos=(9.890999, -0.0009999275, -4.43800068) forward=(-1.19209278E-06, 0, -1) bounds=Center: (9.89, 0.28, -4.44), Extents: (0.57, 0.28, 1.16)
+LANDMARK CampLevel/Camp/ControlTable_2 (1) pos=(0.5854988, -0.004999876, -4.08958054) forward=(-5.36441746E-07, -5.613521E-08, 1) bounds=Center: (0.59, 0.59, -4.03), Extents: (0.78, 0.59, 0.54)
+LANDMARK CampLevel/Camp/ControlTable_2 pos=(10.5529976, 0.00500011444, 2.03499985) forward=(-1, -1.78229769E-08, -4.76837158E-07) bounds=Center: (10.49, 0.73, 2.04), Extents: (0.59, 0.72, 0.63)
+LANDMARK CampLevel/Camp/ControlTable_1 (1) pos=(6.664459, -0.01230526, -6.3199234) forward=(5.66244069E-07, 0, 1) bounds=Center: (6.66, 0.94, -6.27), Extents: (0.99, 0.95, 0.41)
+LANDMARK CampLevel/Camp/ControlTable_1 (2) pos=(9.973457, -0.01230526, -6.3199234) forward=(5.66244069E-07, 0, 1) bounds=Center: (9.97, 0.94, -6.27), Extents: (0.99, 0.95, 0.41)
+LANDMARK CampLevel/PlataformaLanzamiento/ControlTable_2 (2) pos=(-3.08692551, 3.353, 0.441999435) forward=(-1.00000012, -1.782299E-08, -4.76837158E-07) bounds=Center: (-3.17, 4.27, 0.44), Extents: (0.71, 0.92, 0.98)
+LANDMARK HospitalLevel/HospitalEnv/P_BedBedding pos=(-189.648, 0.003000021, 4.250595) forward=(0.99948144, 0, -0.0322033167) bounds=Center: (-189.69, 0.66, 4.37), Extents: (0.67, 0.65, 1.24)
+LANDMARK HospitalLevel/HospitalEnv/P_BedBedding/SM_Bed_01_Base pos=(-189.648, 0.003000021, 4.250595) forward=(0.99948144, -4.37113918E-08, -0.0322033167) bounds=Center: (-189.68, 0.66, 4.37), Extents: (0.65, 0.65, 1.24)
+LANDMARK HospitalLevel/HospitalEnv/P_BedBedding/SM_Bed_01_S pos=(-189.648, 0.003000021, 4.250595) forward=(0.99948144, -4.37113918E-08, -0.0322033167) bounds=Center: (-189.68, 0.58, 4.36), Extents: (0.63, 0.03, 1.10)
+LANDMARK HospitalLevel/HospitalEnv/P_BedBedding/SM_BedBedding_01 pos=(-189.648, 0.003000021, 4.250595) forward=(0.99948144, 0, -0.0322033167) bounds=Center: (-189.69, 0.76, 4.39), Extents: (0.67, 0.18, 1.20)
+LANDMARK HospitalLevel/HospitalEnv/P_Bed_01 pos=(-184.988541, -0.002, 0.598999) forward=(-0.782553852, 0, 0.622583032) bounds=Center: (-185.03, 0.65, 0.48), Extents: (1.24, 0.65, 1.34)
+LANDMARK HospitalLevel/HospitalEnv/P_Bed_01/SM_Bed_01_Base pos=(-184.988541, -0.002, 0.598999) forward=(-0.782553852, -4.37113954E-08, 0.622583) bounds=Center: (-185.03, 0.65, 0.48), Extents: (1.24, 0.65, 1.34)
+LANDMARK HospitalLevel/HospitalEnv/P_Bed_01/SM_Bed_01_S pos=(-184.988541, -0.002, 0.598999) forward=(-0.782553852, -4.37113954E-08, 0.622583) bounds=Center: (-185.03, 0.58, 0.49), Extents: (1.14, 0.03, 1.22)
+LANDMARK RespawnPoint pos=(8.62, 0, 0) forward=(0, 0, 1) bounds=Center: (0.29, 0.90, -0.03), Extents: (0.86, 0.90, 0.18)
+LANDMARK CityLevel/CityLevelEnv/03_Parque_Abandonado/Tablero_de_canasta pos=(370, 3.15, -1586.2) forward=(0, 0, 1) bounds=Center: (370.00, 3.15, -1586.20), Extents: (0.90, 0.50, 0.07)
+SHIP CampLevel/RocketLaunchRoot/RedShip needed=3 bounds=Center: (-5.08, 4.15, 5.17), Extents: (2.40, 4.15, 1.92)
+PORTAL RocksLevel/Portals/Portal6S/Quad pos=(-68.21919, 26.690033, 411.4587) destination=(-45.730835, 11.1975479, 398.111969)
+PORTAL RocksLevel/Portals/Portal8S/Quad pos=(-21.737093, 21.6019688, 418.193665) destination=(-65.24221, 17.8084011, 415.05304)
+PORTAL RocksLevel/Portals/Portal2S/Quad pos=(-34.039856, 1.3185761, 369.70462) destination=(-188.967789, -0.008671522, 2.017353)
+PORTAL RocksLevel/Portals/Portal8E/Quad pos=(-65.33512, 18.80754, 415.362366) destination=(-21.6472054, 20.6084023, 417.866058)
+PORTAL RocksLevel/Portals/Portal9E/Quad pos=(-39.85478, 16.3578148, 437.30603) destination=(-62.1972122, 26.5484028, 435.526031)
+PORTAL RocksLevel/Portals/Portal7S/Quad pos=(-65.99554, 24.5878716, 390.646545) destination=(-79.0472, 17.558403, 395.236053)
+PORTAL HospitalLevel/Portals/Portal1S/Quad pos=(-196.350311, 1.2916, 0.9467926) destination=(-0.00338745117, -0.008733749, 8.723551)
+PORTAL RocksLevel/Portals/Portal4S/Quad pos=(-17.72694, 20.3557053, 380.34967) destination=(-32.87738, -0.342728138, 387.153259)
+PORTAL RocksLevel/Portals/Portal6E/Quad pos=(-46.6199036, 11.3408871, 398.651978) destination=(-68.1286, 25.6906586, 411.149445)
+PORTAL RocksLevel/Portals/Portal3E/Quad pos=(-84.6603546, 3.326002, 354.6844) destination=(-190.09, 0, 6.707592)
+PORTAL DesertLevel/Portals/Portal12E/Quad pos=(2.45458221, 7.14717436, -953.0141) destination=(323.9837, 0.151106, -1641.99719)
+PORTAL RocksLevel/Portals/Portal9S/Quad pos=(-62.2979431, 27.5435066, 435.845764) destination=(-39.76721, 15.3584023, 436.996033)
+PORTAL RocksLevel/Portals/Portal10E/Quad pos=(-66.50466, 20.3241768, 448.478851) destination=(-48.1972046, 30.2284012, 471.58606)
+PORTAL CityLevel/Portals/Portal13E/Quad pos=(369.916779, 1.66653454, -1561.71814) destination=(-196.36, 0, 0.9875946)
+PORTAL CityLevel/Portals/Portal12S/Quad pos=(323.977844, 1.20092177, -1641.97607) destination=(-188.967789, -0.008671522, 2.017353)
+PORTAL RocksLevel/Portals/Portal10S/Quad pos=(-48.2456322, 31.1476021, 471.08075) destination=(-66.42721, 20.2284012, 447.436035)
+PORTAL RocksLevel/Portals/Portal5S/Quad pos=(-42.7367172, 18.0376968, 393.224182) destination=(-15.6719532, 14.2059574, 396.777252)
+PORTAL HospitalLevel/Portals/Portal11E/Quad pos=(-179.962982, 1.30409, 1.46390533) destination=(7.4614563, 5.559685, -828.442261)
+PORTAL DesertLevel/Portals/Portal11S/Quad pos=(7.54867554, 6.761406, -828.5639) destination=(-179.962982, 0.038, 1.47359467)
+PORTAL RocksLevel/Portals/Portal5E/Quad pos=(-15.6305771, 15.2307, 397.002625) destination=(-42.6971, 17.0129566, 393.44986)
+PORTAL RocksLevel/Portals/Portal4E/Quad pos=(-32.836, 0.682013631, 387.378632) destination=(-17.7672062, 19.5684013, 379.656036)
+PORTAL HospitalLevel/Portals/Portal2E/Quad pos=(-189.014114, 1.28277767, 2.01601028) destination=(-34.0773621, 0.27116704, 369.768829)
+PORTAL CampLevel/Portals/Portal1E/Quad pos=(-0.0187892914, 1.04113722, 8.734855) destination=(-196.36, 0, 0.9875946)
+PORTAL HospitalLevel/Portals/Portal3S/Quad pos=(-190.0791, 1.2916, 6.667095) destination=(-84.624054, 2.034402, 354.705383)
+PORTAL RocksLevel/Portals/Portal7E/Quad pos=(-79.13903, 18.5517845, 395.5637) destination=(-65.91396, 23.5908813, 390.32724)
+LIGHTS total=20 shadow=1
+QUALITY Ultra shadowDistance=150 AA=2 pixelLights=4
+PREFAB Assets/Prefabs/Inventory/Orbe.prefab item=orbe bounds=Center: (2.86, 1.74, 3.94), Extents: (0.18, 0.18, 0.18) collider=SphereCollider
+PREFAB Assets/Prefabs/Inventory/EnergySoda.prefab item=soda bounds=Center: (5.95, 1.26, 9.32), Extents: (0.15, 0.26, 0.15) collider=MeshCollider
+PREFAB Assets/Prefabs/Inventory/PizzaHeal.prefab item=pizza bounds=Center: (6.12, 1.03, 6.52), Extents: (0.51, 0.10, 0.51) collider=MeshCollider
+PREFAB Assets/Prefabs/Inventory/CollectibleSmallRock.prefab item=roca bounds=Center: (0.00, 0.00, 0.00), Extents: (0.31, 0.25, 0.31) collider=SphereCollider

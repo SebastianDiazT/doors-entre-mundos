@@ -1,0 +1,26 @@
+FINAL_GAME_PLAYMODE_VALIDATION
+PASS 1: Validacion comienza en Level_Main guardado
+PASS 2: Exactamente un orbe en CampLevel
+PASS 3: Exactamente un orbe en RocksLevel
+PASS 4: Exactamente un orbe en HospitalLevel
+PASS 5: Exactamente un orbe en DesertLevel
+PASS 6: Exactamente un orbe en CityLevel
+PASS 7: Exactamente un orbe en BackroomsLevel
+PASS 8: Hay seis orbes fisicos en total
+PASS 9: Tienda del campamento con una pizza y una bebida
+PASS 10: Hospital con una bebida y sin pizzas
+PASS 11: Desierto con tres pizzas y catorce rocas
+PASS 12: Ciudad con ocho pizzas, ocho bebidas y una roca
+PASS 13: Doce rocas repartidas en RocksLevel, incluidas plataformas
+PASS 14: La nave exige seis orbes
+PASS 15: El objetivo global de seis orbes se instala tambien al iniciar desde el Editor
+PASS 16: Seis perfiles de atmosfera con shader valido
+PASS 17: Fondos visuales sin colision y excluidos del NavMesh
+PASS 18: Las camaras de portal no renderizan automaticamente lejos del jugador
+PASS 19: El render regional restaura el estado global de niebla
+PASS 20: El campamento limita la vision antes de alcanzar otros niveles
+FAIL: System.Exception: El primer orbe se ve y espera la tecla E
+  at FinalGameValidation.Check (System.Boolean ok, System.String message) [0x0004e] in D:\workspace\DSJ\FinalProject_CGVCM\Assets\Editor\FinalGameValidation.cs:61 
+  at FinalGameValidation+<Run>d__22.MoveNext () [0x006c9] in D:\workspace\DSJ\FinalProject_CGVCM\Assets\Editor\FinalGameValidation.cs:128 
+  at FinalGameValidation.Tick () [0x00063] in D:\workspace\DSJ\FinalProject_CGVCM\Assets\Editor\FinalGameValidation.cs:45 
+Checks passed: 20

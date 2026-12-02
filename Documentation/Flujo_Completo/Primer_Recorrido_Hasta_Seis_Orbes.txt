@@ -1,0 +1,185 @@
+FULL_GAME_FLOW_PLAYMODE
+PASS 1: La prueba empieza desde PrincipalMenu
+PASS 2: Escena de build presente: Assets/Scenes/PrincipalMenu.unity
+PASS 3: Escena de build presente: Assets/Scenes/Level_Tutorial.unity
+PASS 4: Escena de build presente: Assets/Scenes/IntroLanding.unity
+PASS 5: Escena de build presente: Assets/Scenes/Level_Main.unity
+PASS 6: Menu principal visible y controlador disponible
+PASS 7: Menu con un unico AudioListener
+PASS 8: Configuracion abre y oculta el panel anterior
+PASS 9: Volumen y sensibilidad responden a sus controles
+PASS 10: Personalizacion aplica el color seleccionado
+PASS 11: Creditos disponibles
+PASS 12: Confirmacion de salida disponible sin cerrar Unity
+PASS 13: Un unico boton Jugar visible y enlazado
+PASS 14: Escena activa: Level_Tutorial
+PASS 15: Tutorial inicializa jugador, HUD e inventario
+PASS 16: La salida del tutorial esta enlazada al aterrizaje
+REAL_INPUT_PENDING TUTORIAL_MOVE_WASD
+PASS 17: WASD real avanza el paso de movimiento
+REAL_INPUT_PENDING TUTORIAL_LOOK_MOUSE
+PASS 18: Movimiento real del mouse avanza el paso de mirada
+PASS 19: El nucleo del tutorial puede enfocarse y muestra la interaccion
+REAL_INPUT_PENDING TUTORIAL_PICKUP_E
+PASS 20: La E real recoge el nucleo
+PASS 21: La recogida real actualiza el tutorial
+REAL_INPUT_PENDING TUTORIAL_INVENTORY_Q_OPEN
+PASS 22: Q real abre la mochila y pausa la simulacion
+PASS 23: Q real avanza el tutorial a la puerta
+REAL_INPUT_PENDING TUTORIAL_INVENTORY_Q_CLOSE
+PASS 24: Cerrar mochila devuelve el tiempo normal
+REAL_INPUT_PENDING TUTORIAL_OPEN_DOOR_E
+PASS 25: E real abre el portal y sincroniza su salida
+PASS 26: El personaje cruza fisicamente el portal del tutorial
+PASS 27: El cruce real actualiza el tutorial
+PASS 28: Escena activa: IntroLanding
+PASS 29: La salida fisica inicia el aterrizaje
+PASS 30: Aterrizaje sin AudioListeners duplicados
+PASS 31: La introduccion usa una copia aditiva del paisaje
+PASS 32: Las presentaciones de objetivos no interfieren con el aterrizaje
+PASS 33: Escena activa: Level_Main
+PASS 34: La partida principal empieza limpia con seis orbes fisicas
+Preparacion: desplazamientos controlados entre objetivos; cruces por CharacterController, callbacks reales de recogida y varias teclas nativas. Dano incidental aislado durante los desplazamientos; pruebas de combate con dano real. Sin fabricar orbes ni llaves.
+PASS 35: Primera llegada presenta el objetivo de CampLevel
+PASS 36: La presentacion protege y pausa el mundo en CampLevel
+PASS 37: Vuelven tiempo, camara e interacciones en CampLevel
+PASS 38: Un unico AudioListener despues de CampLevel
+PASS 39: Nave nueva requiere seis orbes y empieza sin energia
+PASS 40: Una unica orbe fisica en CampLevel
+PASS 41: Una unica orbe fisica en HospitalLevel
+PASS 42: Una unica orbe fisica en RocksLevel
+PASS 43: Una unica orbe fisica en DesertLevel
+PASS 44: Una unica orbe fisica en CityLevel
+PASS 45: Una unica orbe fisica en BackroomsLevel
+PASS 46: CAMP_ORB: objeto enfocado para E
+REAL_INPUT_PENDING CAMP_ORB_E
+PASS 47: CAMP_ORB: se agrega exactamente una unidad real al inventario
+PASS 48: Primera orbe obtenida en el campamento
+PASS 49: Pizza del campamento: recogida valida con alcance y linea de vision
+PASS 50: Pizza del campamento: se agrega exactamente una unidad real al inventario
+PASS 51: Consumir pizza cura 30% y consume una unidad
+PASS 52: Bebida del campamento: recogida valida con alcance y linea de vision
+PASS 53: Bebida del campamento: se agrega exactamente una unidad real al inventario
+PASS 54: Bebida se consume y activa el beneficio de energia y velocidad
+PASS 55: Requisitos de apertura satisfechos para Portal1E
+PASS 56: Cruce fisico y destino correcto de Portal1E a Portal1S
+PASS 57: Primera llegada presenta el objetivo de HospitalLevel
+PASS 58: La presentacion protege y pausa el mundo en HospitalLevel
+PASS 59: Vuelven tiempo, camara e interacciones en HospitalLevel
+PASS 60: Un unico AudioListener despues de HospitalLevel
+PASS 61: Llave hospital: recogida valida con alcance y linea de vision
+PASS 62: Llave hospital: se agrega exactamente una unidad real al inventario
+PASS 63: Orbe hospital: recogida valida con alcance y linea de vision
+PASS 64: Orbe hospital: se agrega exactamente una unidad real al inventario
+PASS 65: Segunda orbe obtenida en el hospital
+PASS 66: Requisitos de apertura satisfechos para Portal2E
+PASS 67: Cruce fisico y destino correcto de Portal2E a Portal2S
+PASS 68: Primera llegada presenta el objetivo de RocksLevel
+PASS 69: La presentacion protege y pausa el mundo en RocksLevel
+PASS 70: Vuelven tiempo, camara e interacciones en RocksLevel
+PASS 71: Un unico AudioListener despues de RocksLevel
+PASS 72: Roca fisica en RocksLevel: recogida valida con alcance y linea de vision
+PASS 73: Roca fisica en RocksLevel: se agrega exactamente una unidad real al inventario
+PASS 74: Robot sobre el NavMesh de RocksLevel con los demas niveles cargados
+PASS 75: Punto de prueba visible y navegable para el robot
+PASS 76: El robot detecta y persigue sin quedarse detenido
+PASS 77: Roca conserva carga, alcance 26 m/s y aturdimiento de diez segundos
+PASS 78: El proyectil real impacta, aturde y consume la roca equipada
+PASS 79: El aturdimiento inmoviliza al robot
+PASS 80: Termina el aturdimiento y el robot recupera su navegacion
+PASS 81: Orbe estatua rocas: recogida valida con alcance y linea de vision
+PASS 82: Orbe estatua rocas: se agrega exactamente una unidad real al inventario
+PASS 83: Tercera orbe obtenida en RocksLevel
+PASS 84: Requisitos de apertura satisfechos para Portal11E
+PASS 85: Cruce fisico y destino correcto de Portal11E a Portal11S
+PASS 86: Primera llegada presenta el objetivo de DesertLevel
+PASS 87: La presentacion protege y pausa el mundo en DesertLevel
+PASS 88: Vuelven tiempo, camara e interacciones en DesertLevel
+PASS 89: Un unico AudioListener despues de DesertLevel
+PASS 90: Todos los lanceros tienen sonidos de lanzamiento e impacto
+PASS 91: Ataque predictivo real lanza un proyectil que causa 25 de dano al jugador
+PASS 92: Lanzamiento e impacto reproducen audio 3D durante el combate
+PASS 93: El primer intento dispara el escape del desierto sin otorgar la orbe
+PASS 94: La orbe recorre diez waypoints mas rapido que el jugador
+PASS 95: La orbe se desplaza de forma visible por el circuito
+PASS 96: Cuarta orbe atrapada al interceptar fisicamente el circuito del desierto
+PASS 97: Requisitos de apertura satisfechos para Portal12E
+PASS 98: Cruce fisico y destino correcto de Portal12E a Portal12S
+PASS 99: Primera llegada presenta el objetivo de CityLevel
+PASS 100: La presentacion protege y pausa el mundo en CityLevel
+PASS 101: Vuelven tiempo, camara e interacciones en CityLevel
+PASS 102: Un unico AudioListener despues de CityLevel
+PASS 103: Ciudad con zombis dispersos y alarmas de tres segundos a distancia casi de contacto
+PASS 104: Pasar a medio metro de la carroceria no dispara la alarma
+PASS 105: Contacto cercano activa realmente la alarma por proximidad
+PASS 106: La alarma se detiene tras tres segundos
+PASS 107: Correr alerta a un zombi aunque el jugador esta detras de su cono visual
+PASS 108: Una alarma no sustituye al jugador que ya fue detectado
+PASS 109: Mordida real quita 15% de vida y reproduce su sonido
+PASS 110: Acercamiento 1 hace escapar a la orbe sin entregarla
+PASS 111: Escape 1 tiene movimiento continuo, estela y rastro
+PASS 112: La ruta 1 llega a una esquina transitable
+PASS 113: Acercamiento 2 hace escapar a la orbe sin entregarla
+PASS 114: Escape 2 tiene movimiento continuo, estela y rastro
+PASS 115: La ruta 2 llega a una esquina transitable
+PASS 116: Acercamiento 3 hace escapar a la orbe sin entregarla
+PASS 117: Escape 3 tiene movimiento continuo, estela y rastro
+PASS 118: La ruta 3 llega a una esquina transitable
+PASS 119: Acercamiento 4 hace escapar a la orbe sin entregarla
+PASS 120: Escape 4 tiene movimiento continuo, estela y rastro
+PASS 121: La ruta 4 llega a una esquina transitable
+PASS 122: Quinto encuentro habilita E y evita recogida automatica
+PASS 123: CITY_FINAL_ORB: objeto enfocado para E
+REAL_INPUT_PENDING CITY_FINAL_ORB_E
+PASS 124: CITY_FINAL_ORB: se agrega exactamente una unidad real al inventario
+PASS 125: Quinta orbe obtenida tras cinco encuentros
+PASS 126: Requisitos de apertura satisfechos para Portal13E
+PASS 127: Cruce fisico y destino correcto de Portal13E a Portal13S
+PASS 128: Primera llegada presenta el objetivo de BackroomsLevel
+PASS 129: La presentacion protege y pausa el mundo en BackroomsLevel
+PASS 130: Vuelven tiempo, camara e interacciones en BackroomsLevel
+PASS 131: Un unico AudioListener despues de BackroomsLevel
+PASS 132: Al cruzar el portal la horda vuelve a deambular
+PASS 133: Las tres cerraduras impiden obtener la ultima orbe antes de resolverlas
+PASS 134: Llave carmesi: recogida valida con alcance y linea de vision
+PASS 135: Llave carmesi: se agrega exactamente una unidad real al inventario
+PASS 136: El monstruo se activa y navega dentro del laberinto
+PASS 137: El primer golpe del monstruo causa exactamente 50 de dano
+PASS 138: El segundo golpe letal activa el jumpscare y pausa el mundo
+PASS 139: La mordida mantiene la animacion durante mas de un segundo
+PASS 140: Jumpscare cercano dura al menos dos segundos aproximadamente
+PASS 141: HAS MUERTO aparece despues de la mordida
+PASS 142: El boton real REAPARECER restaura vida, tiempo y controles
+PASS 143: Morir y reaparecer conserva las cinco orbes y la llave real
+PASS 144: Requisitos de apertura satisfechos para Portal14S
+PASS 145: Cruce fisico y destino correcto de Portal14S a Portal14E
+PASS 146: Revisitar por Portal14S no repite presentaciones
+PASS 147: Llave laberinto 2: recogida valida con alcance y linea de vision
+PASS 148: Llave laberinto 2: se agrega exactamente una unidad real al inventario
+PASS 149: Llave laberinto 3: recogida valida con alcance y linea de vision
+PASS 150: Llave laberinto 3: se agrega exactamente una unidad real al inventario
+PASS 151: Cerradura 1 consume unicamente su llave de color
+PASS 152: La puerta 1 reproduce sonido al abrir
+PASS 153: La puerta 1 abierta libera el paso fisico
+PASS 154: Cerradura 2 consume unicamente su llave de color
+PASS 155: La puerta 2 reproduce sonido al abrir
+PASS 156: La puerta 2 abierta libera el paso fisico
+PASS 157: Cerradura 3 consume unicamente su llave de color
+PASS 158: La puerta 3 reproduce sonido al abrir
+PASS 159: La puerta 3 abierta libera el paso fisico
+PASS 160: Las tres puertas liberan la orbe de Backrooms
+PASS 161: BACKROOMS_FINAL_ORB: objeto enfocado para E
+REAL_INPUT_PENDING BACKROOMS_FINAL_ORB_E
+PASS 162: BACKROOMS_FINAL_ORB: se agrega exactamente una unidad real al inventario
+PASS 163: Las seis orbes de los seis niveles estan en el inventario
+PASS 164: Requisitos de apertura satisfechos para Portal14E
+PASS 165: Cruce fisico y destino correcto de Portal14E a Portal14S
+PASS 166: Revisitar por Portal14E no repite presentaciones
+PASS 167: Exactamente seis presentaciones durante toda la partida, sin repeticiones
+FAIL: System.Exception: Motor alcanzable fuera del trigger de la consola
+  at FullGameFlowValidation.Check (System.Boolean value, System.String message) [0x0003f] in D:\Unity Projects\FinalProject_CGVCM\Assets\Editor\FullGameFlowValidation.cs:60 
+  at FullGameFlowValidation+<RunMain>d__46.MoveNext () [0x01128] in D:\Unity Projects\FinalProject_CGVCM\Assets\Editor\FullGameFlowValidation.Main.cs:122 
+  at FullGameFlowValidation+<Flatten>d__44.MoveNext () [0x0009e] in D:\Unity Projects\FinalProject_CGVCM\Assets\Editor\FullGameFlowValidation.cs:115 
+  at FullGameFlowValidation+<Run>d__43.MoveNext () [0x00095] in D:\Unity Projects\FinalProject_CGVCM\Assets\Editor\FullGameFlowValidation.cs:110 
+  at FullGameFlowValidation.Tick () [0x000a1] in D:\Unity Projects\FinalProject_CGVCM\Assets\Editor\FullGameFlowValidation.cs:32 
+Passed: 167

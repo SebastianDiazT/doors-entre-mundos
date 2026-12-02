@@ -1,0 +1,21 @@
+DESERT_SPEAR_AUDIO_PLAYMODE
+PASS 1: Ambos sonidos asignados en todos los enemigos y su prefab de lanza
+PASS 2: Audio mono precargado: spear_lanzamiento (8.04s)
+PASS 3: Audio mono precargado: spear_impact (8.04s)
+PASS 4: No suenan lanzas al iniciar ni al deambular
+PASS 5: Apuntar no adelanta el sonido de lanzamiento
+PASS 6: La atalaya reproduce un sonido exactamente al crear la lanza
+PASS 7: Lanzamiento 3D con clip y volumen correctos
+PASS 8: El impacto fisico contra jugador suena una vez y conserva 25 de dano
+PASS 9: El impacto termina de sonar aunque se destruya la lanza
+PASS 10: Impacto localizado en el contacto con el jugador, con clip y volumen correctos
+PASS 11: Interrumpir el apuntado por aturdimiento no produce lanzamiento ni sonido
+PASS 12: El enemigo de patrulla tambien reproduce el lanzamiento
+PASS 13: Colision real contra pared: la lanza queda clavada y reproduce impacto
+PASS 14: Sin sonidos repetidos; el impacto nace en la superficie golpeada
+PASS 15: Atenuacion 3D 2-36m y reproduccion unica
+PASS 16: Atenuacion 3D 2-36m y reproduccion unica
+PASS 17: Sin errores ni excepciones durante la prueba
+Passed: 17
+DESERT_SPEAR_AUDIO_PLAYMODE_OK
+Ataque real de atalaya y lanzamiento de patrulla; colisiones fisicas contra jugador y pared. Posiciones y ajustes de prueba descartados al salir de Play. Se comprueba reproduccion de AudioSource, no escucha manual.

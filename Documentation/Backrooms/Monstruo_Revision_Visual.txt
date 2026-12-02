@@ -1,0 +1,32 @@
+BACKROOMS_MONSTER_PLAYMODE
+Idle root=(910.50, -24.85, -2386.50) visualLocal=(0.00, 0.00, 0.00) head=(910.75, -22.66, -2386.78) headOffset=(0.25, 2.19, -0.28) angle=19.65885
+ R body1 enabled=True bounds=Center: (910.31, -23.44, -2386.70), Extents: (1.24, 1.47, 1.25) layer=9
+ R eyes1 enabled=True bounds=Center: (910.22, -22.49, -2386.79), Extents: (0.06, 0.02, 0.06) layer=9
+ R nails1 enabled=True bounds=Center: (910.48, -23.75, -2386.53), Extents: (0.52, 0.10, 0.50) layer=9
+ R spike1 enabled=True bounds=Center: (910.51, -23.15, -2386.46), Extents: (0.61, 0.16, 0.33) layer=9
+ R teeth1 enabled=True bounds=Center: (910.42, -22.88, -2387.06), Extents: (0.09, 0.09, 0.10) layer=9
+ R teeth2 enabled=True bounds=Center: (910.29, -22.80, -2387.02), Extents: (0.12, 0.08, 0.13) layer=9
+Walk root=(910.50, -24.85, -2386.50) visualLocal=(0.00, 0.00, 0.00) head=(910.62, -22.72, -2386.81) headOffset=(0.12, 2.13, -0.31) angle=5.48698
+ R body1 enabled=True bounds=Center: (910.41, -23.43, -2386.76), Extents: (1.13, 1.49, 1.11) layer=9
+ R eyes1 enabled=True bounds=Center: (910.36, -22.47, -2386.86), Extents: (0.07, 0.02, 0.03) layer=9
+ R nails1 enabled=True bounds=Center: (910.48, -23.74, -2386.55), Extents: (0.62, 0.11, 0.28) layer=9
+ R spike1 enabled=True bounds=Center: (910.48, -23.15, -2386.45), Extents: (0.63, 0.16, 0.11) layer=9
+ R teeth1 enabled=True bounds=Center: (910.27, -22.84, -2387.00), Extents: (0.11, 0.10, 0.12) layer=9
+ R teeth2 enabled=True bounds=Center: (910.39, -22.79, -2387.01), Extents: (0.11, 0.10, 0.13) layer=9
+Run root=(910.50, -24.85, -2386.50) visualLocal=(0.00, 0.00, 0.00) head=(910.45, -23.09, -2387.27) headOffset=(-0.05, 1.76, -0.77) angle=13.33207
+ R body1 enabled=True bounds=Center: (910.58, -23.52, -2386.81), Extents: (0.99, 1.43, 0.81) layer=9
+ R eyes1 enabled=True bounds=Center: (910.58, -22.57, -2386.99), Extents: (0.07, 0.02, 0.02) layer=9
+ R nails1 enabled=True bounds=Center: (910.57, -23.81, -2386.56), Extents: (0.62, 0.10, 0.14) layer=9
+ R spike1 enabled=True bounds=Center: (910.57, -23.24, -2386.54), Extents: (0.63, 0.16, 0.15) layer=9
+ R teeth1 enabled=True bounds=Center: (910.53, -22.85, -2387.04), Extents: (0.07, 0.09, 0.08) layer=9
+ R teeth2 enabled=True bounds=Center: (910.51, -22.75, -2387.00), Extents: (0.10, 0.06, 0.11) layer=9
+Attack root=(910.50, -24.85, -2386.50) visualLocal=(0.00, 0.00, 0.00) head=(910.97, -22.99, -2387.97) headOffset=(0.47, 1.86, -1.47) angle=49.3714
+ R body1 enabled=True bounds=Center: (910.51, -23.56, -2386.87), Extents: (0.96, 1.59, 1.18) layer=9
+ R eyes1 enabled=True bounds=Center: (910.50, -22.72, -2387.33), Extents: (0.06, 0.02, 0.02) layer=9
+ R nails1 enabled=True bounds=Center: (910.53, -23.77, -2386.54), Extents: (0.62, 0.12, 0.14) layer=9
+ R spike1 enabled=True bounds=Center: (910.51, -23.21, -2386.70), Extents: (0.64, 0.18, 0.24) layer=9
+ R teeth1 enabled=True bounds=Center: (910.36, -23.13, -2387.45), Extents: (0.08, 0.09, 0.10) layer=9
+ R teeth2 enabled=True bounds=Center: (910.38, -23.09, -2387.36), Extents: (0.10, 0.11, 0.11) layer=9
+PASS 1: Poses de reposo, caminar, correr y ataque sin errores
+Passed: 1
+BACKROOMS_MONSTER_PLAYMODE_OK
